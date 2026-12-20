@@ -1,4 +1,4 @@
-FROM  rust:1.71
+FROM  rust:1.100@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f
 # Set destination for COPY
 WORKDIR /app
 
